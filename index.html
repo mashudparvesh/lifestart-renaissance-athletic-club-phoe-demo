@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeStart - Renaissance Athletic Club | Phoenix, AZ</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CRITICAL ARCHITECTURAL CSS FIXES -->
+    <style>
+        html, body {
+            overflow-x: hidden;
+            max-width: 100%;
+            background-color: #faf7f2;
+            color: #1c1917;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        h1, h2, h3, h4, .font-editorial {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .glass-nav {
+            background: rgba(250, 247, 242, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(180, 83, 9, 0.15);
+        }
+
+        .editorial-border {
+            border-color: rgba(28, 25, 23, 0.12);
+        }
+
+        /* Smooth focus glow */
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #b45309 !important;
+            box-shadow: 0 0 0 3px rgba(180, 83, 9, 0.15);
+        }
+
+        /* Delicate underline slide for navigation links */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -2px;
+            left: 0;
+            background-color: #b45309;
+            transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Image cinematic hover scale */
+        .cinematic-img {
+            transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .group:hover .cinematic-img {
+            transform: scale(1.04);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #faf7f2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d6d3d1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #b45309;
+        }
+    </style>
+</head>
+<body class="bg-[#faf7f2] text-[#1c1917] antialiased selection:bg-[#b45309] selection:text-[#faf7f2]">
+
+    <!-- Floating Glassmorphic Pill Navbar -->
+    <header class="fixed top-4 left-0 right-0 z-50 px-4 flex justify-center">
+        <nav class="glass-nav rounded-full px-6 py-3 flex items-center justify-between gap-8 shadow-sm max-w-5xl w-full">
+            <a href="#" class="font-editorial text-lg font-bold tracking-tight text-[#1c1917] flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#b45309]"></span>
+                <span data-field="business_name">LifeStart</span>
+            </a>
+            
+            <div class="hidden md:flex items-center gap-6 text-sm font-medium text-[#78716c]">
+                <a href="#services" class="nav-link whitespace-nowrap text-[#1c1917] hover:text-[#b45309] transition-colors">Services</a>
+                <a href="#tool" class="nav-link whitespace-nowrap text-[#1c1917] hover:text-[#b45309] transition-colors">Tool</a>
+                <a href="#work" class="nav-link whitespace-nowrap text-[#1c1917] hover:text-[#b45309] transition-colors">Work</a>
+                <a href="#reviews" class="nav-link whitespace-nowrap text-[#1c1917] hover:text-[#b45309] transition-colors">Reviews</a>
+                <a href="#booking" class="nav-link whitespace-nowrap text-[#1c1917] hover:text-[#b45309] transition-colors">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <button id="lang-toggle" class="text-xs font-semibold px-2.5 py-1 rounded-full border border-[#78716c]/30 text-[#1c1917] hover:border-[#b45309] transition-all">
+                    EN / ES
+                </button>
+                <a href="#booking" data-i18n="cta_book" class="bg-[#1c1917] text-[#faf7f2] text-xs font-semibold uppercase tracking-wider px-4 py-2 rounded-full hover:bg-[#b45309] transition-colors whitespace-nowrap">
+                    Reserve
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section: Framed architectural hero -->
+    <section class="min-h-screen pt-32 pb-20 px-4 md:px-12 flex items-center max-w-7xl mx-auto">
+        <div class="w-full border editorial-border p-6 md:p-12 relative bg-[#faf7f2]">
+            <!-- Left vertical index label -->
+            <div class="absolute -left-3 top-12 hidden lg:block -rotate-90 text-[10px] tracking-[0.3em] uppercase text-[#78716c] font-semibold">
+                PHX / 01 &bull; RENAISSANCE SQUARE
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 space-y-8" data-aos="fade-up">
+                    <div class="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-[#b45309] font-semibold">
+                        <span class="w-6 h-[1px] bg-[#b45309]"></span>
+                        <span data-field="tagline">Transform your physique in Renaissance Square</span>
+                    </div>
+                    
+                    <h1 class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-normal leading-[1.1] text-[#1c1917]" data-field="hero_headline">
+                        Elite fitness and strength training in Phoenix
+                    </h1>
+                    
+                    <p class="text-[#78716c] text-base sm:text-lg leading-relaxed font-light max-w-xl" data-field="hero_subtext">
+                        Proven to increase strength and incinerate fat for men and women of all fitness levels. Join our premier Phoenix community to achieve your ultimate health goals.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#booking" data-i18n="cta_book" class="bg-[#b45309] text-[#faf7f2] font-medium px-8 py-4 rounded-none hover:bg-[#1c1917] transition-all duration-300 text-sm tracking-wide">
+                            Book Consultation &rarr;
+                        </a>
+                        <a href="#tool" class="border border-[#1c1917]/30 text-[#1c1917] font-medium px-8 py-4 rounded-none hover:border-[#b45309] hover:text-[#b45309] transition-all duration-300 text-sm tracking-wide">
+                            Desert Hydration Tool
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 relative" data-aos="fade-left">
+                    <div class="aspect-[16/10] overflow-hidden border editorial-border relative group">
+                        <img id="hero-img" src="https://pixabay.com/get/gad9eeb07da4b39efd82bf0793e104fcf1462a0c5c9e348f780718a38f3ad5096a7b1057198f8b150bedc41719b8d46e1eb2081508e64dfdea1a3cc6d4a6a3fe4_1280.jpg" alt="LifeStart Renaissance Athletic Club Gym" class="w-full h-full object-cover cinematic-img">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#1c1917]/40 via-transparent to-transparent opacity-60"></div>
+                        
+                        <!-- Scroll Indicator inside frame bottom right -->
+                        <div class="absolute bottom-4 right-4 bg-[#faf7f2]/90 backdrop-blur px-3 py-1.5 text-[10px] tracking-widest uppercase font-semibold text-[#1c1917] border editorial-border">
+                            Scroll Down &darr;
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Row (High contrast text rule enforced: text-inherit) -->
+            <div id="stats-row" class="grid grid-cols-1 sm:grid-cols-3 gap-8 mt-16 pt-12 border-t editorial-border text-inherit">
+                <!-- Dynamically populated via app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 1: Elite Training Disciplines -->
+    <section id="services" class="py-24 px-4 md:px-12 max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 pb-6 border-b editorial-border">
+            <div>
+                <span class="text-xs uppercase tracking-[0.25em] text-[#b45309] font-semibold block mb-3">01 / DISCIPLINAS</span>
+                <h2 class="font-editorial text-3xl sm:text-4xl text-[#1c1917]" data-field="offerings_title">Elite Training Disciplines</h2>
+            </div>
+            <div id="offering-filters" class="flex flex-wrap gap-2 mt-6 md:mt-0">
+                <!-- Filter buttons injected by app.js -->
+            </div>
+        </div>
+
+        <!-- Borderless Editorial Rows Grid -->
+        <div id="offerings-grid" class="divide-y editorial-border">
+            <!-- Populated via tpl-offering template -->
+        </div>
+    </section>
+
+    <!-- BESPOKE 10x WOW INTERACTIVE WIDGET: Phoenix Heat Hydration & Electrolyte Fuel Calculator -->
+    <section id="tool" class="py-24 bg-[#f2ede4] border-y editorial-border px-4 md:px-12">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-xs uppercase tracking-[0.25em] text-[#b45309] font-semibold block mb-3">02 / BESPOKE CALCULATOR</span>
+                <h2 class="font-editorial text-3xl sm:text-4xl text-[#1c1917] mb-4">Phoenix Heat Hydration & Electrolyte Fuel</h2>
+                <p class="text-[#78716c] text-sm sm:text-base">Custom desert replenishment protocols calibrated for intense workouts in Phoenix, AZ temperatures.</p>
+            </div>
+
+            <div class="bg-[#faf7f2] border editorial-border p-6 sm:p-10 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8" data-aos="fade-up">
+                <!-- Controls Column -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-[#1c1917] mb-2">Body Weight (<span id="unit-label">lbs</span>)</label>
+                        <div class="flex items-center gap-4">
+                            <input type="range" id="calc-weight" min="100" max="300" value="175" class="w-full accent-[#b45309] cursor-pointer">
+                            <span id="weight-val" class="font-editorial text-xl font-bold w-16 text-right">175 lbs</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-[#1c1917] mb-2">Workout Duration (Minutes)</label>
+                        <div class="flex items-center gap-4">
+                            <input type="range" id="calc-duration" min="30" max="180" step="15" value="60" class="w-full accent-[#b45309] cursor-pointer">
+                            <span id="duration-val" class="font-editorial text-xl font-bold w-16 text-right">60 min</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-[#1c1917] mb-2">Environment & Intensity</label>
+                        <select id="calc-environment" class="w-full bg-[#faf7f2] border editorial-border px-4 py-3 text-sm rounded-none text-[#1c1917]">
+                            <option value="indoor-ac">Indoor AC (Moderate Sweat - 75°F)</option>
+                            <option value="outdoor-shade">Outdoor Shaded Patio (Heavy Sweat - 95°F)</option>
+                            <option value="desert-sun" selected>Direct Phoenix Summer Sun (Extreme Sweat - 110°F+)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-[#1c1917] mb-2">Training Type</label>
+                        <div class="grid grid-cols-3 gap-3">
+                            <button type="button" class="calc-type-btn border border-[#b45309] bg-[#b45309] text-[#faf7f2] py-2.5 text-xs uppercase tracking-wider font-semibold transition-all" data-type="strength">Strength</button>
+                            <button type="button" class="calc-type-btn border editorial-border bg-transparent text-[#1c1917] py-2.5 text-xs uppercase tracking-wider font-semibold hover:border-[#b45309] transition-all" data-type="hiit">HIIT / Cardio</button>
+                            <button type="button" class="calc-type-btn border editorial-border bg-transparent text-[#1c1917] py-2.5 text-xs uppercase tracking-wider font-semibold hover:border-[#b45309] transition-all" data-type="endurance">Endurance</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Results & Protocol Summary Column -->
+                <div class="lg:col-span-6 bg-[#f2ede4] border editorial-border p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between border-b editorial-border pb-4 mb-4">
+                            <span class="text-xs uppercase tracking-widest text-[#b45309] font-bold">Your Custom Protocol</span>
+                            <span id="calc-summary-badge" class="text-[10px] bg-[#1c1917] text-[#faf7f2] px-2 py-1 uppercase tracking-wider">Desert Sun Pro</span>
+                        </div>
+
+                        <div class="space-y-4 mb-6">
+                            <div class="flex justify-between items-baseline">
+                                <span class="text-sm text-[#78716c]">Pre-Workout Hydration:</span>
+                                <span id="res-pre" class="font-editorial text-lg font-bold text-[#1c1917]">16 oz water + 300mg sodium</span>
+                            </div>
+                            <div class="flex justify-between items-baseline">
+                                <span class="text-sm text-[#78716c]">During Workout (Per Hour):</span>
+                                <span id="res-during" class="font-editorial text-lg font-bold text-[#1c1917]">32 oz electrolyte mix</span>
+                            </div>
+                            <div class="flex justify-between items-baseline">
+                                <span class="text-sm text-[#78716c]">Post-Workout Replenishment:</span>
+                                <span id="res-post" class="font-editorial text-lg font-bold text-[#1c1917]">24 oz water + 500mg sodium + 300mg potassium</span>
+                            </div>
+                            <div class="flex justify-between items-baseline border-t editorial-border pt-3">
+                                <span class="text-xs uppercase tracking-wider text-[#b45309] font-bold">Total Estimated Fluid Loss:</span>
+                                <span id="res-total" class="font-editorial text-xl font-bold text-[#b45309]">48 oz</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-[#faf7f2] border editorial-border p-4 mb-6">
+                            <span class="block text-[11px] uppercase tracking-wider font-semibold text-[#1c1917] mb-2">Live Ingredient Checklist:</span>
+                            <ul id="res-checklist" class="text-xs text-[#78716c] space-y-1.5 list-disc pl-4">
+                                <li>Filtered spring water</li>
+                               <li>Himalayan pink salt (sodium source)</li>
+                               <li>Coconut water crystals (potassium)</li>
+                               <li>Magnesium glycinate (cramp prevention)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <button id="calc-copy-btn" type="button" class="flex-1 bg-[#1c1917] text-[#faf7f2] text-xs font-semibold uppercase tracking-wider py-3 px-4 hover:bg-[#b45309] transition-colors text-center">
+                            Copy & Add to Booking &rarr;
+                        </button>
+                        <button id="calc-print-btn" type="button" class="border border-[#1c1917] text-[#1c1917] p-3 hover:bg-[#1c1917] hover:text-[#faf7f2] transition-colors" title="Print Summary">
+                            <i class="fa-solid fa-print"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section / Why Phoenix Trusts LifeStart -->
+    <section class="py-24 px-4 md:px-12 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6 relative" data-aos="fade-right">
+                <div class="aspect-[4/3] overflow-hidden border editorial-border">
+                    <img id="about-img" src="https://pixabay.com/get/g41da20ccea0375bcc83d28636e2350738ccaa717880f42f6ac1beacf8ee3d6ef6bb97a1ec602d764a4def64572e395a8ea9229e019a665e840d2ad7a014df972_1280.jpg" alt="LifeStart Interior" class="w-full h-full object-cover cinematic-img">
+                </div>
+            </div>
+            <div class="lg:col-span-6 space-y-6" data-aos="fade-left">
+                <span class="text-xs uppercase tracking-[0.25em] text-[#b45309] font-semibold block">03 / ABOUT THE CLUB</span>
+                <h2 class="font-editorial text-3xl sm:text-4xl text-[#1c1917]" data-field="about_headline">Why Phoenix, AZ Clients Trust LifeStart - Renaissance Athletic Club</h2>
+                <p class="text-[#78716c] text-base leading-relaxed font-light" data-field="about_text">
+                    Located in the heart of Renaissance Square, we deliver top-tier athletic conditioning for beginners and advanced lifters alike. Our expert coaches combine cutting-edge methodologies with a supportive environment to ensure you build muscle and shed fat effectively. Whether you are a member or drop-in guest, our facility is engineered for your peak performance.
+                </p>
+                <div class="pt-4 flex items-center gap-6">
+                    <div>
+                        <span class="font-editorial text-3xl font-bold text-[#1c1917] block">12+</span>
+                        <span class="text-xs uppercase tracking-wider text-[#78716c]">Years in Phoenix</span>
+                    </div>
+                    <div class="w-[1px] h-12 bg-[#1c1917]/15"></div>
+                    <div>
+                        <span class="font-editorial text-3xl font-bold text-[#1c1917] block">480+</span>
+                        <span class="text-xs uppercase tracking-wider text-[#78716c]">Active Members</span>
+                    </div>
+                    <div class="w-[1px] h-12 bg-[#1c1917]/15"></div>
+                    <div>
+                        <span class="font-editorial text-3xl font-bold text-[#1c1917] block">4.8★</span>
+                        <span class="text-xs uppercase tracking-wider text-[#78716c]">Client Rating</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: World-Class Coaching Roster (Showcase) -->
+    <section id="work" class="py-24 bg-[#f2ede4] border-y editorial-border px-4 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-xs uppercase tracking-[0.25em] text-[#b45309] font-semibold block mb-3">04 / EXPERTS</span>
+                <h2 class="font-editorial text-3xl sm:text-4xl text-[#1c1917]" data-field="showcase_title">World-Class Coaching Roster</h2>
+            </div>
+
+            <!-- Showcase Grid -->
+            <div id="showcase-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Populated via tpl-showcase template -->
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Membership Options -->
+    <section class="py-24 px-4 md:px-12 max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+            <span class="text-xs uppercase tracking-[0.25em] text-[#b45309] font-semibold block mb-3">05 / MEMBERSHIP</span>
+            <h2 class="font-editorial text-3xl sm:text-4xl text-[#1c1917] mb-4">Invest in Your Peak Performance</h2>
+            <p class="text-[#78716c] text-sm sm:text-base">Transparent membership tiers designed with zero enrollment friction.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-[#faf7f2] border editorial-border p-8 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-[#78716c] font-semibold block mb-2">Essential Access</span>
+                    <h3 class="font-editorial text-2xl font-bold mb-4">Day Pass & Drop-In</h3>
+                    <div class="font-editorial text-3xl font-bold text-[#b45309] mb-6">$25 <span class="text-xs font-sans text-[#78716c] font-normal">/ visit</span></div>
+                    <ul class="space-y-3 text-sm text-[#78716c] mb-8">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#b45309]"></i> Full gym equipment access</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#b45309]"></i> Locker room & towel service</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#b45309]"></i> Hydration station included</li>
+                    </ul>
+                </div>
+                <a href="#booking" class="w-full text-center border border-[#1c1917] py-3 text-xs uppercase tracking-wider font-semibold hover:bg-[#1c1917] hover:text-[#faf7f2] transition-colors">Select Pass</a>
+            </div>
+
+            <div class="bg-[#1c1917] text-[#faf7f2] border border-[#1c1917] p-8 flex flex-col justify-between relative shadow-xl" data-aos="fade-up" data-aos-delay="200">
+                <div class="absolute -top-3 right-6 bg-[#b45309] text-[#faf7f2] text-[10px] uppercase tracking-widest px-3 py-1 font-semibold">Most Popular</div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-[#b45309] font-semibold block mb-2">Full Membership</span>
+                    <h3 class="font-editorial text-2xl font-bold mb-4 text-[#faf7f2]">Renaissance Club</h3>
+                    <div class="font-editorial text-3xl font-bold text-[#b45309] mb-6">$149 <span class="text-xs font-sans text-[#d6d3d1] font-normal">/ month</span></div>
+                    <ul class="space-y-3 text-sm text-[#d6d3d1] mb-8">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#b45309]"></i> Unlimited 24/7 club access</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#b45309]"></i> All group fitness & HIIT classes</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#b45309]"></i> Quarterly body composition scan</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#b45309]"></i> Guest pass privileges (2/mo)</li>
+                    </ul>
+                </div>
+                <a href="#booking" class="w-full text-center bg-[#b45309] text-[#faf7f2] py-3 text-xs uppercase tracking-wider font-semibold hover:bg-[#faf7f2] hover:text-[#1c1917] transition-colors">Join Club</a>
+            </div>
+
+            <div class="bg-[#faf7f2] border editorial-border p-8 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="300">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-[#78716c] font-semibold block mb-2">Elite Coaching</span>
+                    <h3 class="font-editorial text-2xl font-bold mb-4">1-on-1 Personal Training</h3>
+                    <div class="font-editorial text-3xl font-bold text-[#b45309] mb-6">Custom <span class="text-xs font-sans text-[#78716c] font-normal">/ package</span></div>
+                    <ul class="space-y-3 text-sm text-[#78716c] mb-8">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#b45309]"></i> Dedicated Master Coach</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#b45309]"></i> Tailored macro & nutrition plan</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#b45309]"></i> Bi-weekly performance testing</li>
+                    </ul>
+                </div>
+                <a href="#booking" class="w-full text-center border border-[#1c1917] py-3 text-xs uppercase tracking-wider font-semibold hover:bg-[#1c1917] hover:text-[#faf7f2] transition-colors">Request Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Testimonials -->
+    <section id="reviews" class="py-24 bg-[#f2ede4] border-y editorial-border px-4 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-xs uppercase tracking-[0.25em] text-[#b45309] font-semibold block mb-3">06 / REVIEWS</span>
+                <h2 class="font-editorial text-3xl sm:text-4xl text-[#1c1917]">Trusted by Phoenix Athletes</h2>
+            </div>
+
+            <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Populated via tpl-testimonial template -->
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: FAQ & Map (#booking) -->
+    <section id="booking" class="py-24 px-4 md:px-12 max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+            <span class="text-xs uppercase tracking-[0.25em] text-[#b45309] font-semibold block mb-3">07 / CONTACT & FAQ</span>
+            <h2 class="font-editorial text-3xl sm:text-4xl text-[#1c1917] mb-4">Frequently Asked Questions</h2>
+            <p class="text-[#78716c] text-sm sm:text-base">Everything you need to know about joining LifeStart at Renaissance Square.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-24">
+            <!-- FAQ List -->
+            <div id="faq-list" class="lg:col-span-6 space-y-4">
+                <!-- Populated via tpl-faq template -->
+            </div>
+
+            <!-- Booking / Lead Form & Map -->
+            <div class="lg:col-span-6 bg-[#f2ede4] border editorial-border p-8" data-aos="fade-left">
+                <h3 class="font-editorial text-2xl text-[#1c1917] mb-2">Book Your Visit or Consultation</h3>
+                <p class="text-[#78716c] text-xs mb-6">Fill out the form below and our team will contact you within 2 hours.</p>
+
+                <form id="lead-form" class="space-y-4">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-[#1c1917] mb-1">Full Name</label>
+                        <input type="text" id="lead-name" required class="w-full bg-[#faf7f2] border editorial-border px-4 py-3 text-sm text-[#1c1917]">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider font-semibold text-[#1c1917] mb-1">Phone Number</label>
+                            <input type="tel" id="lead-phone" required class="w-full bg-[#faf7f2] border editorial-border px-4 py-3 text-sm text-[#1c1917]">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider font-semibold text-[#1c1917] mb-1">Email Address</label>
+                            <input type="email" id="lead-email" required class="w-full bg-[#faf7f2] border editorial-border px-4 py-3 text-sm text-[#1c1917]">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-[#1c1917] mb-1">Selected Service / Interest</label>
+                        <select id="lead-service" class="w-full bg-[#faf7f2] border editorial-border px-4 py-3 text-sm text-[#1c1917]">
+                            <option value="General Tour & Day Pass">General Tour & Day Pass</option>
+                            <option value="Hypertrophy & Muscle Building">Hypertrophy & Muscle Building</option>
+                            <option value="Fat Incineration Conditioning">Fat Incineration Conditioning</option>
+                            <option value="Functional Athletic Training">Functional Athletic Training</option>
+                            <option value="1-on-1 Personal Training Consultation">1-on-1 Personal Training Consultation</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-[#1c1917] mb-1">Custom Hydration Notes / Details</label>
+                        <textarea id="lead-details" rows="3" class="w-full bg-[#faf7f2] border editorial-border px-4 py-3 text-sm text-[#1c1917]" placeholder="Calculator protocol will automatically sync here when copied..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-[#1c1917] text-[#faf7f2] text-xs font-semibold uppercase tracking-widest py-4 hover:bg-[#b45309] transition-colors">
+                        Confirm Reservation &rarr;
+                    </button>
+                    <div id="lead-success" class="hidden text-xs text-center text-[#b45309] font-semibold pt-2">
+                        Thank you! Your request has been sent to our Phoenix front desk.
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Google Map Iframe -->
+        <div class="border editorial-overflow border editorial-border overflow-hidden h-[400px] w-full" data-aos="fade-up">
+            <iframe src="https://maps.google.com/maps?q=Renaissance+Square,+Phoenix,+AZ,+USA&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#1c1917] text-[#faf7f2] py-16 px-4 md:px-12 border-t editorial-border">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <div class="space-y-4 md:col-span-2">
+                <a href="#" class="font-editorial text-xl font-bold tracking-tight text-[#faf7f2] flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-[#b45309]"></span>
+                    <span data-field="business_name">LifeStart - Renaissance Athletic Club</span>
+                </a>
+                <p class="text-sm text-[#d6d3d1] font-light max-w-sm" data-field="address">
+                    Renaissance Square, Phoenix, AZ, USA
+                </p>
+                <p class="text-sm text-[#d6d3d1] font-light">
+                    Phone: <span data-field="phone">+1 (602) 555-0143</span><br>
+                    Email: renaissance@lifestart.net
+                </p>
+            </div>
+
+            <div class="space-y-3">
+                <h4 class="text-xs uppercase tracking-widest text-[#b45309] font-semibold">Navigation</h4>
+                <ul class="space-y-2 text-sm text-[#d6d3d1]">
+                    <li><a href="#services" class="hover:text-[#faf7f2] transition-colors">Elite Training Disciplines</a></li>
+                    <li><a href="#tool" class="hover:text-[#faf7f2] transition-colors">Phoenix Hydration Calculator</a></li>
+                    <li><a href="#work" class="hover:text-[#faf7f2] transition-colors">Coaching Roster</a></li>
+                    <li><a href="#reviews" class="hover:text-[#faf7f2] transition-colors">Client Reviews</a></li>
+                    <li><a href="admin.html" class="text-[#b45309] font-semibold hover:underline">Owner Admin Panel</a></li>
+                </ul>
+            </div>
+
+            <div class="space-y-3">
+                <h4 class="text-xs uppercase tracking-widest text-[#b45309] font-semibold">Connect</h4>
+                <div class="flex items-center gap-4 pt-2">
+                    <a href="https://facebook.com" target="_blank" rel="noopener" class="w-10 h-10 rounded-full border border-[#faf7f2]/20 flex items-center justify-center hover:bg-[#b45309] hover:border-[#b45309] transition-all"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" class="w-10 h-10 rounded-full border border-[#faf7f2]/20 flex items-center justify-center hover:bg-[#b45309] hover:border-[#b45309] transition-all"><i class="fa-brands fa-instagram text-sm"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" class="w-10 h-10 rounded-full border border-[#faf7f2]/20 flex items-center justify-center hover:bg-[#b45309] hover:border-[#b45309] transition-all"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" class="w-10 h-10 rounded-full border border-[#faf7f2]/20 flex items-center justify-center hover:bg-[#b45309] hover:border-[#b45309] transition-all"><i class="fa-brands fa-x-twitter text-sm"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto pt-8 border-t border-[#faf7f2]/10 flex flex-col sm:flex-row items-center justify-between text-xs text-[#d6d3d1]">
+            <p>&copy; <span id="current-year"></span> LifeStart - Renaissance Athletic Club. All rights reserved.</p>
+            <p class="mt-4 sm:mt-0">Phoenix Desert Atelier & Heavy Athletics Architecture.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp/Chat Button -->
+    <a href="https://wa.me/16025550143" target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-40 bg-[#25d366] text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 transition-transform" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- Modal Overlay -->
+    <div id="modal-overlay" class="fixed inset-0 z-50 bg-[#1c1917]/70 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="bg-[#faf7f2] border editorial-border max-w-lg w-full p-8 relative shadow-2xl">
+            <button id="modal-close" class="absolute top-4 right-4 text-[#1c1917] hover:text-[#b45309] text-xl font-bold">&times;</button>
+            <div id="modal-body">
+                <!-- Modal content populated dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- CUSTOM PER-SITE CARD TEMPLATES -->
+    <template id="tpl-offering">
+        <div class="py-6 group transition-colors hover:bg-[#f2ede4]/50 px-4" data-category="">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+                <div class="md:col-span-1">
+                    <span class="font-editorial text-2xl text-[#b45309] font-bold" data-tpl="index">01</span>
+                </div>
+                <div class="md:col-span-3">
+                    <span class="text-[10px] uppercase tracking-widest text-[#78716c] font-semibold block mb-1" data-tpl="category">Strength</span>
+                    <h3 class="font-editorial text-xl font-bold text-[#1c1917]" data-tpl="title">Title</h3>
+                </div>
+                <div class="md:col-span-5">
+                    <p class="text-sm text-[#78716c] font-light leading-relaxed" data-tpl="description">Description</p>
+                </div>
+                <div class="md:col-span-3 flex items-center justify-between md:justify-end gap-6">
+                    <span class="font-editorial text-lg font-bold text-[#1c1917]" data-tpl="price">$149</span>
+                    <a href="#booking" data-book-service="" class="text-xs uppercase tracking-wider font-semibold text-[#b45309] hover:underline whitespace-nowrap">Select &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <template id="tpl-showcase">
+        <div class="border editorial-border bg-[#faf7f2] group overflow-hidden">
+            <div class="aspect-[4/3] overflow-hidden">
+                <img data-tpl="image" class="w-full h-full object-cover cinematic-img" src="" alt="" />
+            </div>
+            <div class="p-6">
+                <span class="text-[10px] uppercase tracking-widest text-[#b45309] font-semibold block mb-1" data-tpl="tag">Tag</span>
+                <h3 class="font-editorial text-xl font-bold text-[#1c1917] mb-2" data-tpl="title">Title</h3>
+                <p class="text-xs text-[#78716c] font-light leading-relaxed" data-tpl="subtitle">Subtitle</p>
+            </div>
+        </div>
+    </template>
+
+    <template id="tpl-testimonial">
+        <div class="bg-[#faf7f2] border editorial-border p-8 flex flex-col justify-between" data-aos="fade-up">
+            <div>
+                <div class="text-[#b45309] text-xl mb-4"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="font-editorial text-lg text-[#1c1917] italic mb-6 leading-relaxed" data-tpl="quote">Quote</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-sm text-[#1c1917]" data-tpl="author">Author</h4>
+                <span class="text-xs text-[#78716c]" data-tpl="role">Role</span>
+            </div>
+        </div>
+    </template>
+
+    <template id="tpl-faq">
+        <div class="border editorial-border bg-[#faf7f2]" data-aos="fade-up">
+            <details class="group p-6">
+                <summary data-tpl="q" class="font-editorial text-lg font-semibold text-[#1c1917] cursor-pointer list-none flex items-center justify-between">
+                    Question?
+                    <span class="transition-transform group-open:rotate-45 text-[#b45309] font-bold text-xl">+</span>
+                </summary>
+                <p data-tpl="a" class="mt-4 text-sm text-[#78716c] font-light leading-relaxed"></p>
+            </details>
+        </div>
+    </template>
+
+    <!-- CONFIG & MAIN APP SCRIPT -->
+    <script id="default-config" type="application/json">
+    {
+        "tagline": "Transform your physique in Renaissance Square",
+        "hero_headline": "Elite fitness and strength training in Phoenix",
+        "hero_subtext": "Proven to increase strength and incinerate fat for men and women of all fitness levels. Join our premier Phoenix community to achieve your ultimate health goals.",
+        "about_headline": "Why Phoenix, AZ Clients Trust LifeStart - Renaissance Athletic Club",
+        "about_text": "Located in the heart of Renaissance Square, we deliver top-tier athletic conditioning for beginners and advanced lifters alike. Our expert coaches combine cutting-edge methodologies with a supportive environment to ensure you build muscle and shed fat effectively. Whether you are a member or drop-in guest, our facility is engineered for your peak performance.",
+        "stats": [
+            {"value": "12+", "label": "Years in Phoenix, AZ"},
+            {"value": "480+", "label": "Clients Served"},
+            {"value": "4.8★", "label": "Client Rating"}
+        ],
+        "offerings": [
+            {
+                "title": "Hypertrophy & Muscle Building",
+                "category": "Strength",
+                "d": "$149 / month",
+                "price": "$149 / month",
+                "description": "Scientific progressive overload programs designed to maximize muscle growth. Perfect for intermediate and advanced lifters seeking serious gains."
+            },
+            {
+                "title": "Fat Incineration Conditioning",
+                "category": "Cardio & HIIT",
+                "d": "$129 / month",
+                "price": "$129 / month",
+                "description": "High-intensity metabolic conditioning designed to torch calories and melt stubborn fat. Experience fast, sustainable body composition changes."
+            },
+            {
+                "title": "Functional Athletic Training",
+                "category": "Performance",
+                "d": "$159 / month",
+                "price": "$159 / month",
+                "description": "Enhance agility, core stability, and raw power for everyday life or competitive sports. Led by elite coaches right here in Phoenix."
+            },
+            {
+                "title": "1-on-1 Personal Coaching",
+                "category": "Personal Training",
+                "d": "Custom / Consultation",
+                "price": "Custom / Consultation",
+                "description": "Tailored workout regimens and nutritional guidance built around your exact goals. Get dedicated support from our world-class coaching staff."
+            }
+        ],
+        "showcase": [
+            {
+                "title": "Marcus Vance",
+                "tag": "Head Strength Coach",
+                "subtitle": "Specializes in powerlifting and advanced neuromuscular adaptation.",
+                "image": "https://pixabay.com/get/g7d768e6d03b11d70f7eb31ee17012dd894d300d026cd96369e06b94536dbcef7083390bf4ed194a0b2c3e85df2aaf2bc714b00ec87782fd48d5f6f3df7fe9c97_1280.jpg"
+            },
+            {
+                "title": "Elena Rostova",
+                "tag": "Metabolic Conditioning Expert",
+                "subtitle": "Master of high-intensity fat loss and functional movement patterns.",
+                "image": "https://pixabay.com/get/gc7acf08fdb7c468c2bab93b787ac5f39cdb94c2c3d243290d3e58d984f47635d34674638afa727b76620ace7f8373d92c6d03c946b83d707e52c706d5817335a_1280.jpg"
+            },
+            {
+                "title": "David Kincaid",
+                "tag": "Athletic Performance Lead",
+                "subtitle": "Focused on explosive power, speed, and injury prevention.",
+                "image": "https://pixabay.com/get/g3580ad837e3f28b593bc4baf1a8688308856366e7baa7cfe90a2dd10233c955520a24d1c260716a3897871aaeff5dc14ede93a4332c0661280810fc9debb830f_1280.jpg"
+            },
+            {
+                "title": "Sophia Chen",
+                "tag": "Mobility & Recovery Specialist",
+                "subtitle": "Ensures longevity, flexibility, and optimal recovery for heavy lifters.",
+                "image": "https://pixabay.com/get/gbc3d6b9f549118f22ef052b7d1567b8e7ab8dcbadc9d1f9d20c1e718ede2dfba092b455c5e7a94e599cf02c36dadb7293b1de55a7d82c21c2037a7e7b9a57d1c_1280.jpg"
+            }
+        ],
+        "testimonials": [
+            {
+                "author": "Jordan Miller",
+                "role": "Phoenix Local & Member",
+                "quote": "LifeStart at Renaissance Square completely changed my approach to fitness. I've added serious muscle and dropped my body fat percentage significantly."
+            },
+            {
+                "author": "Sarah Jenkins",
+                "role": "Software Engineer",
+                "quote": "The coaches here are top-tier and genuinely care about your form and progress. Best athletic club in downtown Phoenix by far!"
+            },
+            {
+                "author": "Michael Torres",
+                "role": "Advanced Lifter",
+                "quote": "As someone who has lifted for years, finding coaches who could actually push my limits was tough. LifeStart exceeded all my expectations."
+            }
+        ],
+        "faqs": [
+            {
+                "q": "Do you offer day passes or options for non-members in Phoenix?",
+                "a": "Yes! We welcome both members and non-members at Renaissance Square. Drop-ins and short-term passes are available."
+            },
+            {
+                "q": "Are the workouts suitable for absolute beginners?",
+                "a": "Absolutely. Our expert trainers scale every movement to match your current fitness level, ensuring a safe and effective workout whether you are new or advanced."
+            },
+            {
+                "q": "How do I book a personal training consultation?",
+                "a": "You can easily schedule a consultation by calling us at +1 (602) 555-0143 or emailing renaissance@lifestart.net."
+            }
+        ],
+        "translations_alt": {
+            "tagline": "Transforma tu físico en Renaissance Square",
+            "hero_headline": "Entrenamiento físico y de fuerza de élite en Phoenix",
+            "hero_subtext": "Comprobado para aumentar la fuerza y quemar grasa para hombres y mujeres de todos los niveles. Únete a nuestra comunidad principal en Phoenix para lograr tus metas de salud.",
+            "about_headline": "Por qué los clientes de Phoenix, AZ confían en LifeStart - Renaissance Athletic Club",
+            "about_text": "Ubicados en el corazón de Renaissance Square, ofrecemos acondicionamiento atlético de primera para principiantes y levantadores avanzados. Nuestros entrenadores expertos combinan metodologías de vanguardia con un ambiente de apoyo para asegurar que ganes músculo y pierdas grasa eficazmente. Ya seas socio o visitante, nuestras instalaciones están diseñadas para tu máximo rendimiento.",
+            "offerings_title": "Disciplinas de Entrenamiento de Élite",
+            "showcase_title": "Plantilla de Entrenadores de Clase Mundial",
+            "cta_book": "Reservar Consulta"
+        },
+        "business_name": "LifeStart - Renaissance Athletic Club",
+        "category": "GYM",
+        "city": "Phoenix, AZ",
+        "country": "USA",
+        "phone": "+1 (602) 555-0143",
+        "email": "renaissance@lifestart.net",
+        "address": "Renaissance Square, Phoenix, AZ, USA",
+        "currency": "USD",
+        "currency_symbol": "$",
+        "hero_image": "https://pixabay.com/get/gad9eeb07da4b39efd82bf0793e104fcf1462a0c5c9e348f780718a38f3ad5096a7b1057198f8b150bedc41719b8d46e1eb2081508e64dfdea1a3cc6d4a6a3fe4_1280.jpg",
+        "about_image": "https://pixabay.com/get/g41da20ccea0375bcc83d28636e2350738ccaa717880f42f6ac1beacf8ee3d6ef6bb97a1ec602d764a4def64572e395a8ea9229e019a665e840d2ad7a014df972_1280.jpg",
+        "promo_video": "",
+        "offerings_title": "Elite Training Disciplines",
+        "showcase_title": "World-Class Coaching Roster",
+        "lang_alt": {
+            "enabled": true,
+            "code": "ES",
+            "name": "Spanish",
+            "rtl": false
+        }
+    }
+    </script>
+
+    <!-- BESPOKE WOW WIDGET JAVASCRIPT & APP RUNTIME -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initialize AOS
+            if (typeof AOS !== 'undefined') {
+                AOS.init({ duration: 800, once: true });
+            }
+
+            // Current Year
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            // Load Config Data
+            let config = {};
+            try {
+                const configEl = document.getElementById('default-config');
+                if (configEl) config = JSON.parse(configEl.textContent);
+            } catch (e) {
+                console.error("Error parsing config", e);
+            }
+
+            // Render Data fields
+            document.querySelectorAll('[data-field]').forEach(el => {
+                const field = el.getAttribute('data-field');
+                if (config[field]) el.textContent = config[field];
+            });
+
+            // Render Stats Row
+            const statsRow = document.getElementById('stats-row');
+            if (statsRow && config.stats) {
+                statsRow.innerHTML = config.stats.map(s => `
+                    <div>
+                        <span class="font-editorial text-4xl font-normal text-inherit block mb-1">${s.value}</span>
+                        <span class="text-xs uppercase tracking-wider text-inherit font-medium">${s.label}</span>
+                    </div>
+                `).join('');
+            }
+
+            // Render Offerings with Filtering
+            const offeringsGrid = document.getElementById('offerings-grid');
+            const offeringFilters = document.getElementById('offering-filters');
+            let currentFilter = 'All';
+
+            function renderOfferings(filter = 'All') {
+                if (!offeringsGrid || !config.offerings) return;
+                const template = document.getElementById('tpl-offering');
+                if (!template) return;
+
+                offeringsGrid.innerHTML = '';
+                
+                const filtered = filter === 'All' 
+                    ? config.offerings 
+                    : config.offerings.filter(o => o.category === filter);
+
+                filtered.forEach((item, index) => {
+                    const clone = template.content.cloneNode(true);
+                    const idxStr = (index + 1).toString().padStart(2, '0');
+                    clone.querySelector('[data-tpl="index"]').textContent = idxStr;
+                    clone.querySelector('[data-tpl="category"]').textContent = item.category;
+                    clone.querySelector('[data-tpl="title"]').textContent = item.title;
+                    clone.querySelector('[data-tpl="description"]').textContent = item.description;
+                    clone.querySelector('[data-tpl="price"]').textContent = item.price;
+                    
+                    const bookBtn = clone.querySelector('[data-book-service]');
+                    if (bookBtn) {
+                        bookBtn.addEventListener('click', (e) => {
+                            e.preventDefault();
+                            const selectEl = document.getElementById('lead-service');
+                            if (selectEl) {
+                                selectEl.value = item.title;
+                            }
+                            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+                        });
+                    }
+
+                    offeringsGrid.appendChild(clone);
+                });
+            }
+
+            if (offeringFilters && config.offerings) {
+                const categories = ['All', ...new Set(config.offerings.map(o => o.category))];
+                offeringFilters.innerHTML = categories.map(cat => `
+                    <button class="px-4 py-1.5 text-xs uppercase tracking-wider font-semibold border ${cat === currentFilter ? 'bg-[#b45309] text-[#faf7f2] border-[#b45309]' : 'border-[#1c1917]/20 text-[#1c1917] hover:border-[#b45309]'} transition-all" data-cat="${cat}">
+                        ${cat}
+                    </button>
+                `).join('');
+
+                offeringFilters.querySelectorAll('button').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        currentFilter = btn.getAttribute('data-cat');
+                        offeringFilters.querySelectorAll('button').forEach(b => {
+                            b.className = b.getAttribute('data-cat') === currentFilter 
+                                ? 'px-4 py-1.5 text-xs uppercase tracking-wider font-semibold border bg-[#b45309] text-[#faf7f2] border-[#b45309] transition-all'
+                                : 'px-4 py-1.5 text-xs uppercase tracking-wider font-semibold border border-[#1c1917]/20 text-[#1c1917] hover:border-[#b45309] transition-all';
+                        });
+                        renderOfferings(currentFilter);
+                    });
+                });
+            }
+
+            renderOfferings('All');
+
+            // Render Showcase
+            const showcaseGrid = document.getElementById('showcase-grid');
+            if (showcaseGrid && config.showcase) {
+                const template = document.getElementById('tpl-showcase');
+                if (template) {
+                    showcaseGrid.innerHTML = '';
+                    config.showcase.forEach(item => {
+                        const clone = template.content.cloneNode(true);
+                        clone.querySelector('[data-tpl="image"]').src = item.image;
+                        clone.querySelector('[data-tpl="image"]').alt = item.title;
+                        clone.querySelector('[data-tpl="tag"]').textContent = item.tag;
+                        clone.querySelector('[data-tpl="title"]').textContent = item.title;
+                        clone.querySelector('[data-tpl="subtitle"]').textContent = item.subtitle;
+                        showcaseGrid.appendChild(clone);
+                    });
+                }
+            }
+
+            // Render Testimonials
+            const testimonialsGrid = document.getElementById('testimonials-grid');
+            if (testimonialsGrid && config.testimonials) {
+                const template = document.getElementById('tpl-testimonial');
+                if (template) {
+                    testimonialsGrid.innerHTML = '';
+                    config.testimonials.forEach(item => {
+                        const clone = template.content.cloneNode(true);
+                        clone.querySelector('[data-tpl="quote"]').textContent = item.quote;
+                        clone.querySelector('[data-tpl="author"]').textContent = item.author;
+                        clone.querySelector('[data-tpl="role"]').textContent = item.role;
+                        testimonialsGrid.appendChild(clone);
+                    });
+                }
+            }
+
+            // Render FAQs
+            const faqList = document.getElementById('faq-list');
+            if (faqList && config.faqs) {
+                const template = document.getElementById('tpl-faq');
+                if (template) {
+                    faqList.innerHTML = '';
+                    config.faqs.forEach(item => {
+                        const clone = template.content.cloneNode(true);
+                        clone.querySelector('[data-tpl="q"]').textContent = item.q;
+                        clone.querySelector('[data-tpl="a"]').textContent = item.a;
+                        faqList.appendChild(clone);
+                    });
+                }
+            }
+
+            // --- BESPOKE WOW WIDGET INTERACTIVE LOGIC ---
+            const weightInput = document.getElementById('calc-weight');
+            const weightVal = document.getElementById('weight-val');
+            const durationInput = document.getElementById('calc-duration');
+            const durationVal = document.getElementById('duration-val');
+            const envSelect = document.getElementById('calc-environment');
+            const typeBtns = document.querySelectorAll('.calc-type-btn');
+
+            let currentTrainingType = 'strength';
+
+            typeBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    typeBtns.forEach(b => {
+                        b.classList.remove('bg-[#b45309]', 'text-[#faf7f2]', 'border-[#b45309]');
+                        b.classList.add('bg-transparent', 'text-[#1c1917]', 'editorial-border');
+                    });
+                    btn.classList.add('bg-[#b45309]', 'text-[#faf7f2]', 'border-[#b45309]');
+                    btn.classList.remove('bg-transparent', 'text-[#1c1917]');
+                    currentTrainingType = btn.getAttribute('data-type');
+                    updateCalculator();
+                });
+            });
+
+            function updateCalculator() {
+                const weight = parseInt(weightInput.value);
+                const duration = parseInt(durationInput.value);
+                const env = envSelect.value;
+
+                weightVal.textContent = weight + ' lbs';
+                durationVal.textContent = duration + ' min';
+
+                // Multipliers
+                let envMultiplier = 1.0;
+                let badgeText = 'Indoor AC Club';
+                if (env === 'outdoor-shade') {
+                    envMultiplier = 1.35;
+                    badgeText = 'Shaded Patio Pro';
+                } else if (env === 'desert-sun') {
+                    envMultiplier = 1.75;
+                    badgeText = 'Phoenix Desert Sun Pro';
+                }
+
+                let typeMultiplier = 1.0;
+                if (currentTrainingType === 'hiit') typeMultiplier = 1.25;
+                if (currentTrainingType === 'endurance') typeMultiplier = 1.4;
+
+                // Calculations
+                const baseOzPerMin = (weight / 150) * 0.35;
+                const totalOz = Math.round(baseOzPerMin * duration * envMultiplier * typeMultiplier);
+                const preOz = Math.round(totalOz * 0.3);
+                const duringOzPerHour = Math.round((totalOz * 0.5) / (duration / 60));
+                const postOz = Math.round(totalOz * 0.4);
+
+                const sodiumMg = Math.round(totalOz * 18);
+                const potassiumMg = Math.round(totalOz * 8);
+
+                document.getElementById('res-pre').textContent = `${preOz} oz water + ${Math.round(sodiumMg * 0.3)}mg sodium`;
+                document.getElementById('res-during').textContent = `${duringOzPerHour} oz electrolyte mix/hr`;
+                document.getElementById('res-post').textContent = `${postOz} oz water + ${Math.round(sodiumMg * 0.5)}mg sodium + ${potassiumMg}mg potassium`;
+                document.getElementById('res-total').textContent = `${totalOz} oz total fluid loss`;
+                document.getElementById('calc-summary-badge').textContent = badgeText;
+            }
+
+            if (weightInput) weightInput.addEventListener('input', updateCalculator);
+            if (durationInput) durationInput.addEventListener('input', updateCalculator);
+            if (envSelect) envSelect.addEventListener('change', updateCalculator);
+            updateCalculator();
+
+            // Copy & Sync to Booking Form
+            const copyBtn = document.getElementById('calc-copy-btn');
+            if (copyBtn) {
+                copyBtn.addEventListener('click', () => {
+                    const total = document.getElementById('res-total').textContent;
+                    const pre = document.getElementById('res-pre').textContent;
+                    const during = document.getElementById('res-during').textContent;
+                    const post = document.getElementById('res-post').textContent;
+                    const badge = document.getElementById('calc-summary-badge').textContent;
+
+                    const summaryText = `[Phoenix Hydration Protocol - ${badge}] Total: ${total} | Pre: ${pre} | During: ${during} | Post: ${post}`;
+                    
+                    const detailsField = document.getElementById('lead-details');
+                    if (detailsField) {
+                        detailsField.value = summaryText;
+                    }
+
+                    document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+                });
+            }
+
+            const printBtn = document.getElementById('calc-print-btn');
+            if (printBtn) {
+                printBtn.addEventListener('click', () => {
+                    window.print();
+                });
+            }
+
+            // Lead Form Submission
+            const leadForm = document.getElementById('lead-form');
+            const leadSuccess = document.getElementById('lead-success');
+            if (leadForm) {
+                leadForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    if (leadSuccess) {
+                        leadSuccess.classList.remove('hidden');
+                        setTimeout(() => {
+                            leadSuccess.classList.add('hidden');
+                            leadForm.reset();
+                        }, 5000);
+                    }
+                });
+            }
+
+            // Language Toggle (EN / ES)
+            const langToggle = document.getElementById('lang-toggle');
+            let isSpanish = false;
+            if (langToggle) {
+                langToggle.addEventListener('click', () => {
+                    isSpanish = !isSpanish;
+                    langToggle.textContent = isSpanish ? 'ES / EN' : 'EN / ES';
+                    
+                    if (isSpanish && config.translations_alt) {
+                        const t = config.translations_alt;
+                        if (t.tagline) document.querySelector('[data-field="tagline"]').textContent = t.tagline;
+                        if (t.hero_headline) document.querySelector('[data-field="hero_headline"]').textContent = t.hero_headline;
+                        if (t.hero_subtext) document.querySelector('[data-field="hero_subtext"]').textContent = t.hero_subtext;
+                        if (t.about_headline) document.querySelector('[data-field="about_headline"]').textContent = t.about_headline;
+                        if (t.about_text) document.querySelector('[data-field="about_text"]').textContent = t.about_text;
+                        if (t.offerings_title) document.querySelector('[data-field="offerings_title"]').textContent = t.offerings_title;
+                        if (t.showcase_title) document.querySelector('[data-field="showcase_title"]').textContent = t.showcase_title;
+                        document.querySelectorAll('[data-i18n="cta_book"]').forEach(el => el.textContent = t.cta_book);
+                    } else {
+                        if (config.tagline) document.querySelector('[data-field="tagline"]').textContent = config.tagline;
+                        if (config.hero_headline) document.querySelector('[data-field="hero_headline"]').textContent = config.hero_headline;
+                        if (config.hero_subtext) document.querySelector('[data-field="hero_subtext"]').textContent = config.hero_subtext;
+                        if (config.about_headline) document.querySelector('[data-field="about_headline"]').textContent = config.about_headline;
+                        if (config.about_text) document.querySelector('[data-field="about_text"]').textContent = config.about_text;
+                        if (config.offerings_title) document.querySelector('[data-field="offerings_title"]').textContent = config.offerings_title;
+                        if (config.showcase_title) document.querySelector('[data-field="showcase_title"]').textContent = config.showcase_title;
+                        document.querySelectorAll('[data-i18n="cta_book"]').forEach(el => el.textContent = 'Book Consultation \u2192');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

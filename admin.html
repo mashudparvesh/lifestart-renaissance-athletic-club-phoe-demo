@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | LifeStart - Renaissance Athletic Club</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-slate-100 text-slate-900 min-h-screen" style="font-family: Inter, sans-serif;">
+  <div id="admin-login" class="min-h-screen flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl shadow-xl p-8 max-w-md w-full space-y-5 border border-slate-200">
+      <h1 class="text-2xl font-bold">Owner Admin Dashboard</h1>
+      <p class="text-sm text-slate-500">Full CMS: Add, edit, or remove packages, photos, reviews, FAQs, and manage leads.<br><span class="font-semibold text-amber-700">Demo Password: demo1234</span></p>
+      <input id="admin-pass" type="password" placeholder="Enter password (demo1234)" class="w-full px-4 py-3 rounded-xl border border-slate-300" />
+      <button id="login-btn" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3 rounded-xl">Sign In</button>
+      <p id="login-err" class="hidden text-xs text-red-600 font-medium">Incorrect password. Try: demo1234</p>
+      <a href="index.html" class="block text-center text-sm text-slate-500 hover:underline">&larr; Back to Website</a>
+    </div>
+  </div>
+
+  <div id="admin-panel" class="hidden max-w-6xl mx-auto p-4 sm:p-8 space-y-8">
+    <div class="flex flex-wrap items-center justify-between gap-4 bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+      <div><h1 class="text-xl font-bold">Website CMS &amp; Lead Manager</h1><p class="text-xs text-slate-500">Add, edit, or remove any item—changes update your live site immediately.</p></div>
+      <div class="flex gap-3">
+        <a href="index.html" class="bg-amber-600 hover:bg-amber-500 text-white text-sm font-semibold px-4 py-2 rounded-xl">View Live Site &rarr;</a>
+        <button id="reset-cfg-btn" class="bg-slate-200 hover:bg-slate-300 text-slate-800 text-sm font-semibold px-4 py-2 rounded-xl">Reset Defaults</button>
+      </div>
+    </div>
+
+    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-6">
+      <h2 class="font-bold text-lg border-b pb-2">1. Brand Info, Hero &amp; About Photos</h2>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div><label class="text-xs font-semibold text-slate-600">Business Name</label><input id="ed-name" class="w-full mt-1 px-3 py-2 border rounded-lg" /></div>
+        <div><label class="text-xs font-semibold text-slate-600">Tagline</label><input id="ed-tagline" class="w-full mt-1 px-3 py-2 border rounded-lg" /></div>
+        <div><label class="text-xs font-semibold text-slate-600">Phone</label><input id="ed-phone" class="w-full mt-1 px-3 py-2 border rounded-lg" /></div>
+        <div><label class="text-xs font-semibold text-slate-600">Address</label><input id="ed-address" class="w-full mt-1 px-3 py-2 border rounded-lg" /></div>
+        <div class="sm:col-span-2"><label class="text-xs font-semibold text-slate-600">Hero Headline</label><input id="ed-hero-h" class="w-full mt-1 px-3 py-2 border rounded-lg" /></div>
+        <div class="sm:col-span-2"><label class="text-xs font-semibold text-slate-600">Hero Subtext</label><textarea id="ed-hero-p" rows="2" class="w-full mt-1 px-3 py-2 border rounded-lg"></textarea></div>
+        <div><label class="text-xs font-semibold text-slate-600">Hero Photo URL or Upload</label><input id="ed-hero-img" class="w-full mt-1 px-3 py-2 border rounded-lg text-xs" /><input type="file" accept="image/*" data-upload-target="ed-hero-img" class="mt-1 text-xs" /></div>
+        <div><label class="text-xs font-semibold text-slate-600">About Photo URL or Upload</label><input id="ed-about-img" class="w-full mt-1 px-3 py-2 border rounded-lg text-xs" /><input type="file" accept="image/*" data-upload-target="ed-about-img" class="mt-1 text-xs" /></div>
+        <div class="sm:col-span-2"><label class="text-xs font-semibold text-slate-600">About Headline</label><input id="ed-about-h" class="w-full mt-1 px-3 py-2 border rounded-lg" /></div>
+        <div class="sm:col-span-2"><label class="text-xs font-semibold text-slate-600">About Description</label><textarea id="ed-about-p" rows="2" class="w-full mt-1 px-3 py-2 border rounded-lg"></textarea></div>
+      </div>
+
+      <div class="pt-4 border-t">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-bold text-lg">2. Elite Training Disciplines (Add / Edit / Remove)</h2>
+          <button id="add-off-btn" type="button" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-3 py-2 rounded-lg">+ Add Package</button>
+        </div>
+        <div id="ed-offerings-list" class="space-y-3"></div>
+      </div>
+
+      <div class="pt-4 border-t">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-bold text-lg">3. World-Class Coaching Roster (Add / Edit / Remove)</h2>
+          <button id="add-show-btn" type="button" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-3 py-2 rounded-lg">+ Add Item</button>
+        </div>
+        <div id="ed-showcase-list" class="grid sm:grid-cols-2 gap-3"></div>
+      </div>
+
+      <div class="pt-4 border-t">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-bold text-lg">4. FAQs (Add / Edit / Remove)</h2>
+          <button id="add-faq-btn" type="button" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-3 py-2 rounded-lg">+ Add FAQ</button>
+        </div>
+        <div id="ed-faq-list" class="space-y-2"></div>
+      </div>
+
+      <div class="pt-2">
+        <button id="save-cfg-btn" class="bg-slate-900 hover:bg-slate-800 text-white font-bold px-6 py-3 rounded-xl">Save All Changes</button>
+        <span id="save-toast" class="hidden ml-3 text-sm text-emerald-600 font-semibold">Saved!</span>
+      </div>
+    </div>
+
+    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between"><h2 class="font-bold text-lg">5. Incoming Leads &amp; Inquiries</h2><button id="clear-leads-btn" class="text-xs text-red-600 hover:underline font-semibold">Clear All</button></div>
+      <div class="overflow-x-auto"><table class="w-full text-sm text-left"><thead class="bg-slate-50 text-xs uppercase text-slate-500"><tr><th class="p-3">Date</th><th class="p-3">Type</th><th class="p-3">Name</th><th class="p-3">Contact</th><th class="p-3">Details</th><th class="p-3">Action</th></tr></thead><tbody id="leads-tbody" class="divide-y"></tbody></table></div>
+    </div>
+  </div>
+  <script id="default-config" type="application/json">{"tagline": "Transform your physique in Renaissance Square", "hero_headline": "Elite fitness and strength training in Phoenix", "hero_subtext": "Proven to increase strength and incinerate fat for men and women of all fitness levels. Join our premier Phoenix community to achieve your ultimate health goals.", "about_headline": "Why Phoenix, AZ Clients Trust LifeStart - Renaissance Athletic Club", "about_text": "Located in the heart of Renaissance Square, we deliver top-tier athletic conditioning for beginners and advanced lifters alike. Our expert coaches combine cutting-edge methodologies with a supportive environment to ensure you build muscle and shed fat effectively. Whether you are a member or drop-in guest, our facility is engineered for your peak performance.", "stats": [{"value": "12+", "label": "Years in Phoenix, AZ"}, {"value": "480+", "label": "Clients Served"}, {"value": "4.8\u2605", "label": "Client Rating"}], "offerings": [{"title": "Hypertrophy & Muscle Building", "category": "Strength", "d": "$149 / month", "price": "$149 / month", "description": "Scientific progressive overload programs designed to maximize muscle growth. Perfect for intermediate and advanced lifters seeking serious gains."}, {"title": "Fat Incineration Conditioning", "category": "Cardio & HIIT", "d": "$129 / month", "price": "$129 / month", "description": "High-intensity metabolic conditioning designed to torch calories and melt stubborn fat. Experience fast, sustainable body composition changes."}, {"title": "Functional Athletic Training", "category": "Performance", "d": "$159 / month", "price": "$159 / month", "description": "Enhance agility, core stability, and raw power for everyday life or competitive sports. Led by elite coaches right here in Phoenix."}, {"title": "1-on-1 Personal Coaching", "category": "Personal Training", "d": "Custom / Consultation", "price": "Custom / Consultation", "description": "Tailored workout regimens and nutritional guidance built around your exact goals. Get dedicated support from our world-class coaching staff."}], "showcase": [{"title": "Marcus Vance", "tag": "Head Strength Coach", "subtitle": "Specializes in powerlifting and advanced neuromuscular adaptation.", "image": "https://pixabay.com/get/g7d768e6d03b11d70f7eb31ee17012dd894d300d026cd96369e06b94536dbcef7083390bf4ed194a0b2c3e85df2aaf2bc714b00ec87782fd48d5f6f3df7fe9c97_1280.jpg"}, {"title": "Elena Rostova", "tag": "Metabolic Conditioning Expert", "subtitle": "Master of high-intensity fat loss and functional movement patterns.", "image": "https://pixabay.com/get/gc7acf08fdb7c468c2bab93b787ac5f39cdb94c2c3d243290d3e58d984f47635d34674638afa727b76620ace7f8373d92c6d03c946b83d707e52c706d5817335a_1280.jpg"}, {"title": "David Kincaid", "tag": "Athletic Performance Lead", "subtitle": "Focused on explosive power, speed, and injury prevention.", "image": "https://pixabay.com/get/g3580ad837e3f28b593bc4baf1a8688308856366e7baa7cfe90a2dd10233c955520a24d1c260716a3897871aaeff5dc14ede93a4332c0661280810fc9debb830f_1280.jpg"}, {"title": "Sophia Chen", "tag": "Mobility & Recovery Specialist", "subtitle": "Ensures longevity, flexibility, and optimal recovery for heavy lifters.", "image": "https://pixabay.com/get/gbc3d6b9f549118f22ef052b7d1567b8e7ab8dcbadc9d1f9d20c1e718ede2dfba092b455c5e7a94e599cf02c36dadb7293b1de55a7d82c21c2037a7e7b9a57d1c_1280.jpg"}], "testimonials": [{"author": "Jordan Miller", "role": "Phoenix Local & Member", "quote": "LifeStart at Renaissance Square completely changed my approach to fitness. I've added serious muscle and dropped my body fat percentage significantly."}, {"author": "Sarah Jenkins", "role": "Software Engineer", "quote": "The coaches here are top-tier and genuinely care about your form and progress. Best athletic club in downtown Phoenix by far!"}, {"author": "Michael Torres", "role": "Advanced Lifter", "quote": "As someone who has lifted for years, finding coaches who could actually push my limits was tough. LifeStart exceeded all my expectations."}], "faqs": [{"q": "Do you offer day passes or options for non-members in Phoenix?", "a": "Yes! We welcome both members and non-members at Renaissance Square. Drop-ins and short-term passes are available."}, {"q": "Are the workouts suitable for absolute beginners?", "a": "Absolutely. Our expert trainers scale every movement to match your current fitness level, ensuring a safe and effective workout whether you are new or advanced."}, {"q": "How do I book a personal training consultation?", "a": "You can easily schedule a consultation by calling us at +1 (602) 555-0143 or emailing renaissance@lifestart.net."}], "translations_alt": {"tagline": "Transforma tu f\u00edsico en Renaissance Square", "hero_headline": "Entrenamiento f\u00edsico y de fuerza de \u00e9lite en Phoenix", "hero_subtext": "Comprobado para aumentar la fuerza y quemar grasa para hombres y mujeres de todos los niveles. \u00danete a nuestra comunidad principal en Phoenix para lograr tus metas de salud.", "about_headline": "Por qu\u00e9 los clientes de Phoenix, AZ conf\u00edan en LifeStart - Renaissance Athletic Club", "about_text": "Ubicados en el coraz\u00f3n de Renaissance Square, ofrecemos acondicionamiento atl\u00e9tico de primera para principiantes y levantadores avanzados. Nuestros entrenadores expertos combinan metodolog\u00edas de vanguardia con un ambiente de apoyo para asegurar que ganes m\u00fasculo y pierdas grasa eficazmente. Ya seas socio o visitante, nuestras instalaciones est\u00e1n dise\u00f1adas para tu m\u00e1ximo rendimiento.", "offerings_title": "Disciplinas de Entrenamiento de \u00c9lite", "showcase_title": "Plantilla de Entrenadores de Clase Mundial", "cta_book": "Reservar Consulta"}, "business_name": "LifeStart - Renaissance Athletic Club", "category": "GYM", "city": "Phoenix, AZ", "country": "USA", "phone": "+1 (602) 555-0143", "email": "renaissance@lifestart.net", "address": "Renaissance Square, Phoenix, AZ, USA", "currency": "USD", "currency_symbol": "$", "hero_image": "https://pixabay.com/get/gad9eeb07da4b39efd82bf0793e104fcf1462a0c5c9e348f780718a38f3ad5096a7b1057198f8b150bedc41719b8d46e1eb2081508e64dfdea1a3cc6d4a6a3fe4_1280.jpg", "about_image": "https://pixabay.com/get/g41da20ccea0375bcc83d28636e2350738ccaa717880f42f6ac1beacf8ee3d6ef6bb97a1ec602d764a4def64572e395a8ea9229e019a665e840d2ad7a014df972_1280.jpg", "promo_video": "", "offerings_title": "Elite Training Disciplines", "showcase_title": "World-Class Coaching Roster", "lang_alt": {"enabled": true, "code": "ES", "name": "Spanish", "rtl": false}}</script>
+  <script src="app.js"></script>
+</body>
+</html>

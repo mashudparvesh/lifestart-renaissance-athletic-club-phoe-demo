@@ -1,0 +1,138 @@
+{
+  "tagline": "Transform your physique in Renaissance Square",
+  "hero_headline": "Elite fitness and strength training in Phoenix",
+  "hero_subtext": "Proven to increase strength and incinerate fat for men and women of all fitness levels. Join our premier Phoenix community to achieve your ultimate health goals.",
+  "about_headline": "Why Phoenix, AZ Clients Trust LifeStart - Renaissance Athletic Club",
+  "about_text": "Located in the heart of Renaissance Square, we deliver top-tier athletic conditioning for beginners and advanced lifters alike. Our expert coaches combine cutting-edge methodologies with a supportive environment to ensure you build muscle and shed fat effectively. Whether you are a member or drop-in guest, our facility is engineered for your peak performance.",
+  "stats": [
+    {
+      "value": "12+",
+      "label": "Years in Phoenix, AZ"
+    },
+    {
+      "value": "480+",
+      "label": "Clients Served"
+    },
+    {
+      "value": "4.8\u2605",
+      "label": "Client Rating"
+    }
+  ],
+  "offerings": [
+    {
+      "title": "Hypertrophy & Muscle Building",
+      "category": "Strength",
+      "d": "$149 / month",
+      "price": "$149 / month",
+      "description": "Scientific progressive overload programs designed to maximize muscle growth. Perfect for intermediate and advanced lifters seeking serious gains."
+    },
+    {
+      "title": "Fat Incineration Conditioning",
+      "category": "Cardio & HIIT",
+      "d": "$129 / month",
+      "price": "$129 / month",
+      "description": "High-intensity metabolic conditioning designed to torch calories and melt stubborn fat. Experience fast, sustainable body composition changes."
+    },
+    {
+      "title": "Functional Athletic Training",
+      "category": "Performance",
+      "d": "$159 / month",
+      "price": "$159 / month",
+      "description": "Enhance agility, core stability, and raw power for everyday life or competitive sports. Led by elite coaches right here in Phoenix."
+    },
+    {
+      "title": "1-on-1 Personal Coaching",
+      "category": "Personal Training",
+      "d": "Custom / Consultation",
+      "price": "Custom / Consultation",
+      "description": "Tailored workout regimens and nutritional guidance built around your exact goals. Get dedicated support from our world-class coaching staff."
+    }
+  ],
+  "showcase": [
+    {
+      "title": "Marcus Vance",
+      "tag": "Head Strength Coach",
+      "subtitle": "Specializes in powerlifting and advanced neuromuscular adaptation.",
+      "image": "https://pixabay.com/get/g7d768e6d03b11d70f7eb31ee17012dd894d300d026cd96369e06b94536dbcef7083390bf4ed194a0b2c3e85df2aaf2bc714b00ec87782fd48d5f6f3df7fe9c97_1280.jpg"
+    },
+    {
+      "title": "Elena Rostova",
+      "tag": "Metabolic Conditioning Expert",
+      "subtitle": "Master of high-intensity fat loss and functional movement patterns.",
+      "image": "https://pixabay.com/get/gc7acf08fdb7c468c2bab93b787ac5f39cdb94c2c3d243290d3e58d984f47635d34674638afa727b76620ace7f8373d92c6d03c946b83d707e52c706d5817335a_1280.jpg"
+    },
+    {
+      "title": "David Kincaid",
+      "tag": "Athletic Performance Lead",
+      "subtitle": "Focused on explosive power, speed, and injury prevention.",
+      "image": "https://pixabay.com/get/g3580ad837e3f28b593bc4baf1a8688308856366e7baa7cfe90a2dd10233c955520a24d1c260716a3897871aaeff5dc14ede93a4332c0661280810fc9debb830f_1280.jpg"
+    },
+    {
+      "title": "Sophia Chen",
+      "tag": "Mobility & Recovery Specialist",
+      "subtitle": "Ensures longevity, flexibility, and optimal recovery for heavy lifters.",
+      "image": "https://pixabay.com/get/gbc3d6b9f549118f22ef052b7d1567b8e7ab8dcbadc9d1f9d20c1e718ede2dfba092b455c5e7a94e599cf02c36dadb7293b1de55a7d82c21c2037a7e7b9a57d1c_1280.jpg"
+    }
+  ],
+  "testimonials": [
+    {
+      "author": "Jordan Miller",
+      "role": "Phoenix Local & Member",
+      "quote": "LifeStart at Renaissance Square completely changed my approach to fitness. I've added serious muscle and dropped my body fat percentage significantly."
+    },
+    {
+      "author": "Sarah Jenkins",
+      "role": "Software Engineer",
+      "quote": "The coaches here are top-tier and genuinely care about your form and progress. Best athletic club in downtown Phoenix by far!"
+    },
+    {
+      "author": "Michael Torres",
+      "role": "Advanced Lifter",
+      "quote": "As someone who has lifted for years, finding coaches who could actually push my limits was tough. LifeStart exceeded all my expectations."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you offer day passes or options for non-members in Phoenix?",
+      "a": "Yes! We welcome both members and non-members at Renaissance Square. Drop-ins and short-term passes are available."
+    },
+    {
+      "q": "Are the workouts suitable for absolute beginners?",
+      "a": "Absolutely. Our expert trainers scale every movement to match your current fitness level, ensuring a safe and effective workout whether you are new or advanced."
+    },
+    {
+      "q": "How do I book a personal training consultation?",
+      "a": "You can easily schedule a consultation by calling us at +1 (602) 555-0143 or emailing renaissance@lifestart.net."
+    }
+  ],
+  "translations_alt": {
+    "tagline": "Transforma tu f\u00edsico en Renaissance Square",
+    "hero_headline": "Entrenamiento f\u00edsico y de fuerza de \u00e9lite en Phoenix",
+    "hero_subtext": "Comprobado para aumentar la fuerza y quemar grasa para hombres y mujeres de todos los niveles. \u00danete a nuestra comunidad principal en Phoenix para lograr tus metas de salud.",
+    "about_headline": "Por qu\u00e9 los clientes de Phoenix, AZ conf\u00edan en LifeStart - Renaissance Athletic Club",
+    "about_text": "Ubicados en el coraz\u00f3n de Renaissance Square, ofrecemos acondicionamiento atl\u00e9tico de primera para principiantes y levantadores avanzados. Nuestros entrenadores expertos combinan metodolog\u00edas de vanguardia con un ambiente de apoyo para asegurar que ganes m\u00fasculo y pierdas grasa eficazmente. Ya seas socio o visitante, nuestras instalaciones est\u00e1n dise\u00f1adas para tu m\u00e1ximo rendimiento.",
+    "offerings_title": "Disciplinas de Entrenamiento de \u00c9lite",
+    "showcase_title": "Plantilla de Entrenadores de Clase Mundial",
+    "cta_book": "Reservar Consulta"
+  },
+  "business_name": "LifeStart - Renaissance Athletic Club",
+  "category": "GYM",
+  "city": "Phoenix, AZ",
+  "country": "USA",
+  "phone": "+1 (602) 555-0143",
+  "email": "renaissance@lifestart.net",
+  "address": "Renaissance Square, Phoenix, AZ, USA",
+  "currency": "USD",
+  "currency_symbol": "$",
+  "hero_image": "https://pixabay.com/get/gad9eeb07da4b39efd82bf0793e104fcf1462a0c5c9e348f780718a38f3ad5096a7b1057198f8b150bedc41719b8d46e1eb2081508e64dfdea1a3cc6d4a6a3fe4_1280.jpg",
+  "about_image": "https://pixabay.com/get/g41da20ccea0375bcc83d28636e2350738ccaa717880f42f6ac1beacf8ee3d6ef6bb97a1ec602d764a4def64572e395a8ea9229e019a665e840d2ad7a014df972_1280.jpg",
+  "promo_video": "",
+  "offerings_title": "Elite Training Disciplines",
+  "showcase_title": "World-Class Coaching Roster",
+  "lang_alt": {
+    "enabled": true,
+    "code": "ES",
+    "name": "Spanish",
+    "rtl": false
+  }
+}
